@@ -1,0 +1,37 @@
+[
+  {
+    "file": "assets/videos/materi-1.mp4",
+    "bytes": 10101053,
+    "sha256": "7f26b896bf46f05a05a9e416e6addb8f9a1afdfcdb16ac9c796f96f8eb7d8154"
+  },
+  {
+    "file": "assets/videos/materi-2.mp4",
+    "bytes": 9753951,
+    "sha256": "ea1e49d32f0f3c50116d6b977ef0e5a8ef8ac3720daf2d60eb6e6923dc518a34"
+  },
+  {
+    "file": "assets/videos/materi-3.mp4",
+    "bytes": 9726201,
+    "sha256": "aed154cc526e100337bf4a41135b73ae6590f0b9c324f1643c4175b05b096484"
+  },
+  {
+    "file": "assets/videos/materi-4.mp4",
+    "bytes": 3249455,
+    "sha256": "5de8862dc27baa7d8cdf0d0bc2992293e5b0884064175add7f3e5831b49c24d0"
+  },
+  {
+    "file": "assets/videos/materi-5.mp4",
+    "bytes": 22180586,
+    "sha256": "f0db75d11e1a98bd8826e2b702a2919763c389c206adc52c8712062424a6d065"
+  },
+  {
+    "file": "assets/videos/materi-6.mp4",
+    "bytes": 19025808,
+    "sha256": "b931cd37e2f13772e95998f5eda6e7f178380832fd95b038ebc542aee6a278a5"
+  },
+  {
+    "file": "assets/videos/video-pembuka.mp4",
+    "bytes": 16886230,
+    "sha256": "a286533756e770db3c6a91f4ba8975af85ec2a70fe9af894ccb69ebc94217828"
+  }
+]
